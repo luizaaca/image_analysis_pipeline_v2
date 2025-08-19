@@ -42,7 +42,15 @@ The script is designed to be **compatible with the Google Photos Takeout sidecar
    ```bash
    # Contents of the .env file
    OPENROUTER_API_KEY="YOUR_API_KEY_HERE"
+   OPENROUTER_MODEL="YOUR_MODEL_HERE"
    ```
+   
+   Or set environment variables:
+   ```bash
+   export OPENROUTER_API_KEY="YOUR_API_KEY_HERE"
+   export OPENROUTER_MODEL="YOUR_MODEL_HERE"
+   ```
+
 
 4. Run the pipeline, specifying the path to your image(s):
    ```bash
