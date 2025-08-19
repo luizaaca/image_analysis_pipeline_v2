@@ -1,0 +1,18 @@
+# Ambiente virtual
+venv/
+__pycache__/
+
+# Arquivo de variáveis de ambiente local
+.env
+
+# Arquivos de output gerados pelo script
+photos_with_descriptions.json
+*.iptc
+
+# Arquivos de imagem
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.txt
+*.json

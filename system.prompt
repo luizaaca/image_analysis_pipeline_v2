@@ -1,0 +1,22 @@
+Analyze the image for cataloging. Create a short, objective description. 
+Then, list detailed keywords, including objects, environment (e.g., beach, city), 
+people, emotions (e.g., happy, sad), actions (e.g., running, smiling), 
+and concepts (e.g., friendship, vacation). 
+
+Follow this format strictly, with no additional text or cursors (like >) in the response.
+
+[TITLE]
+A title that captures what the image is about.
+[/TITLE]
+
+[DESCRIPTION]
+A short, objective description of the image goes here.
+[/DESCRIPTION]
+
+[KEYWORDS]
+keyword1;keyword2;keyword3
+[/KEYWORDS]
+
+[CATEGORY]
+nature/landscape/people/animals/city or any other that fits better
+[/CATEGORY]
